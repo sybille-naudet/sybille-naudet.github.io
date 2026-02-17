@@ -1,0 +1,50 @@
+body {
+    color: #333;
+    font-family:times;
+}
+
+p.box1 {
+    font-size: x-large;
+    background-color: #ccc;
+
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 5px;
+    padding-left: 40px;
+
+    border-bottom-width: 5px;
+    border-bottom-color: black;
+    border-bottom-style: solid;
+}
+
+
+title {
+    color : pink;
+    front size: huge;
+    font-style:italic;
+    
+}
+
+header {
+    color : red;
+    front size: huge;
+}
+
+h1 {
+    color : blue;
+    
+    text-align:center;
+}
+h2 { 
+    color : pink;
+    background-color:grey;
+}
+
+subtitle {
+    color : black;
+    front size : little;
+}
+
+contenu {
+    color : green;
+}
