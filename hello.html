@@ -1,40 +1,74 @@
-<html>
-  <head>
-      <link rel="stylesheet" href="hello.css">
-      <title>
-    CV - Sybille Naudet
-  </title>
-  </head>
-  
-  <body>
-   <div class="container">
-      <header>
-         <h1>Sybille Naudet</h1>
-         <p class="subtitle">Etudiante aux Mines de Paris</p>
-         <div class="contact">
-            syb.ndt@gmail.com
-            <br>0749035825
-            <br>Paris
-         </div>
-      </header>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="hello.css">
+    <title>CV Sybille Naudet</title>
+</head>
+<body>
 
-      <section>
-         <h2>Expériences</h2>
-         <div class="card">
-            <ul>
-               <li>Cours particuliers de maths et physique</li>
-               <li>Animatrice de ski</li>
-               <li>Stage aux CHU de Nantes - urgences pédiatriques</li>
-            </ul>
-         </div>
-      </section>
+    <div class="page-cv">
+        
+        <header class="entete">
+            <h1>Sybille Naudet</h1>
+            <p class="etudes">Étudiante aux Mines de Paris</p>
+            <div class="infos-contact">
+                syb.ndt@gmail.com | 07 49 03 58 25 | Paris
+            </div>
+        </header>
 
-      <section>
-         <h2>Formation</h2>
-         <div class="card">
-            <div class="item"><strong>Mines de PARIS</strong></div> 
-            <div class="item">CPGE PSI* Stanislas PARIS</div>
-         </div>
-      </section>
-  </body>
+        <div class="barre-bleue"></div>
+
+        <section class="section">
+            <h2 class="titre-bleu">Formation</h2>
+            
+            <div class="bloc-info">
+                <div class="ligne">
+                    <strong>Mines de Paris - PSL</strong>
+                    <span class="date">2023 — Présent</span>
+                </div>
+                <p>Cycle Ingénieur Civil</p>
+            </div>
+
+            <div class="bloc-info">
+                <div class="ligne">
+                    <strong>Lycée Stanislas (Paris)</strong>
+                    <span class="date">2021 — 2023</span>
+                </div>
+                <p>Classe préparatoire PSI*</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="titre-bleu">Expériences</h2>
+            
+            <div class="bloc-info">
+                <div class="ligne">
+                    <strong>Cours particuliers</strong>
+                    <span class="date">Depuis 2022</span>
+                </div>
+                <ul class="liste-points">
+                    <li>Maths et Physique pour lycéens.</li>
+                    <li>Préparation aux contrôles et méthode de travail.</li>
+                </ul>
+            </div>
+
+            <div class="bloc-info">
+                <div class="ligne">
+                    <strong>Animatrice de ski</strong>
+                    <span class="date">Hiver 2022</span>
+                </div>
+                <p>Encadrement et cours pour débutants.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="titre-bleu">Compétences</h2>
+            <p><strong>Informatique :</strong> Python, HTML et CSS.</p>
+            <p><strong>Langues :</strong> Anglais (C1), Espagnol (B2).</p>
+        </section>
+
+    </div>
+
+</body>
 </html>

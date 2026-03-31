@@ -1,71 +1,84 @@
+/* Style général de la page */
 body {
-    background-color: #f4f7f6;
-    color: #333;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    line-height: 1.6;
+    background-color: #f2f2f2; /* Gris clair pour le fond */
+    font-family: Arial, sans-serif;
     margin: 0;
-    padding: 40px;
-}
-.container {
-    max-width: 800px;
-    margin: auto;
-    background: white;
-    padding: 40px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    border-radius: 8px;
+    padding: 30px;
 }
 
-/* En-tête */
-header {
+/* Le cadre blanc du CV */
+.page-cv {
+    background-color: white;
+    max-width: 800px;
+    margin: auto; /* Pour centrer le CV sur l'écran */
+    padding: 40px;
+    border: 1px solid #ddd;
+}
+
+/* Style de l'en-tête (Nom et Contact) */
+.entete {
     text-align: center;
-    border-bottom: 2px solid #2c3e50;
-    padding-bottom: 20px;
-    margin-bottom: 30px;
 }
 
 h1 {
-    color: #2c3e50;
-    font-size: 2.5em;
-    margin: 0;
+    color: #003366; /* Bleu foncé classique */
+    margin-bottom: 5px;
     text-transform: uppercase;
-    letter-spacing: 2px;
 }
 
-.subtitle {
-    font-size: 1.2em;
-    color: #34495e;
-    font-weight: bold;
-    margin-top: 5px;
+.etudes {
+    font-size: 1.2rem;
+    color: #555;
+    margin-top: 0;
 }
 
-.contact {
-    font-size: 0.9em;
-    color: #7f8c8d;
+.infos-contact {
+    font-size: 0.9rem;
+    color: #777;
 }
 
-/* Sections */
-h2 {
-    color: #ff794c;
-    border-left: 5px solid #ff794c;
-    padding-left: 10px;
-    text-transform: uppercase;
-    font-size: 1.1em;
+/* La petite barre sous l'en-tête */
+.barre-bleue {
+    height: 3px;
+    background-color: #003366;
+    margin: 20px 0;
 }
 
-.card {
+/* Style des sections (Formation, Expériences...) */
+.section {
     margin-bottom: 25px;
 }
 
-ul {
+.titre-bleu {
+    color: #003366;
+    border-bottom: 1px solid #003366;
+    padding-bottom: 5px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+
+/* Pour mettre le texte à gauche et la date à droite */
+.ligne {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+.date {
+    color: #888;
+    font-style: italic;
+}
+
+.bloc-info {
+    margin-bottom: 15px;
+}
+
+.liste-points {
+    margin-top: 5px;
     padding-left: 20px;
 }
 
-li {
-    margin-bottom: 10px;
-}
-
-.item {
-    margin-bottom: 8px;
-    display: flex;
-    justify-content: space-between;
+/* On enlève les marges par défaut des paragraphes pour que ce soit plus serré */
+p {
+    margin: 2px 0;
 }
